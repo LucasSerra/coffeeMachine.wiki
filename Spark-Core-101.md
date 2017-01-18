@@ -16,5 +16,5 @@ Components list:
 * Genenral electronic components (resistor, capacitor, etc)
 
 Treshold value for light sensor on analog reading
-*Light on: 700-800
-*Light off: 100-200
+* Light on: 700-800
+* Light off: 100-200
