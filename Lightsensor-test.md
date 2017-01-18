@@ -1,5 +1,3 @@
-{{{
-
 // Defines the pins to which the light sensor and LED are connected.
 const int pinLight = A0;
 const int pinLed   = 7;
@@ -30,5 +28,3 @@ void loop()
          Serial.println("luz acesa");
     }
 }
-
-}}}
